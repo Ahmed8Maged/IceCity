@@ -1,0 +1,14 @@
+D:\IceCity\IceCity\bin\Debug\net10.0\IceCity.exe
+D:\IceCity\IceCity\bin\Debug\net10.0\IceCity.deps.json
+D:\IceCity\IceCity\bin\Debug\net10.0\IceCity.runtimeconfig.json
+D:\IceCity\IceCity\bin\Debug\net10.0\IceCity.dll
+D:\IceCity\IceCity\bin\Debug\net10.0\IceCity.pdb
+D:\IceCity\IceCity\obj\Debug\net10.0\IceCity.GeneratedMSBuildEditorConfig.editorconfig
+D:\IceCity\IceCity\obj\Debug\net10.0\IceCity.AssemblyInfoInputs.cache
+D:\IceCity\IceCity\obj\Debug\net10.0\IceCity.AssemblyInfo.cs
+D:\IceCity\IceCity\obj\Debug\net10.0\IceCity.csproj.CoreCompileInputs.cache
+D:\IceCity\IceCity\obj\Debug\net10.0\IceCity.dll
+D:\IceCity\IceCity\obj\Debug\net10.0\refint\IceCity.dll
+D:\IceCity\IceCity\obj\Debug\net10.0\IceCity.pdb
+D:\IceCity\IceCity\obj\Debug\net10.0\IceCity.genruntimeconfig.cache
+D:\IceCity\IceCity\obj\Debug\net10.0\ref\IceCity.dll
